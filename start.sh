@@ -20,22 +20,22 @@ cat > /etc/xray/config.json << EOF
   "inbounds": [{
     "listen": "0.0.0.0",
     "port": ${PORT},
-    "protocol": "vmess",
+    "protocol": "vless",
     "settings": {
       "clients": [
         {
           "id": "${UUID}",
-          "level": 1,
-          "security": "auto"
+          }
+        ],
+        "decryption": "none"
+      },
+      "streamSettings": {
+        "network": "xhttp",
+        "xhttpSettings": {
+          "mode": "stream-one",
+          "path": "/moyu"
         }
-      ]
-    },
-    "streamSettings": {
-      "network": "ws",
-      "wsSettings": {
-        "path": "/hi"
       }
-    }
   }],   
   "routing": {
     "domainStrategy": "AsIs",
