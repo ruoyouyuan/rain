@@ -32,7 +32,7 @@ cat > /etc/xray/config.json << EOF
       "streamSettings": {
         "network": "xhttp",
         "xhttpSettings": {
-          "mode": "stream-one",
+          "mode": "auto",
           "path": "/moyu"
         }
       }
