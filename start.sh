@@ -24,7 +24,7 @@ cat > /etc/xray/config.json << EOF
     "settings": {
       "clients": [
         {
-          "id": "${UUID}",
+          "id": "${UUID}"
           }
         ],
         "decryption": "none"
